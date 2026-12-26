@@ -9,4 +9,4 @@ A static study app: no build step, server or accounts. Open `index.html`, or dep
 - `app.js`: sessions, spaced revision, exams, attendance and progress.
 
 To deploy on Vercel, import this repo as a **new** project with the framework preset set to "Other".
-Progress is saved in the browser (localStorage). The Shelf page has backup and restore.
+Progress is saved in the browser (localStorage). The Shelf page can export a backup file and import it again.
